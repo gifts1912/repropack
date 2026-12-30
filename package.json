@@ -1,0 +1,67 @@
+{
+  "name": "dsh-repropack",
+  "description": "Research Code Packaging: Inspect dependencies, Review sensitive files, Package a research ZIP. Local processing in DeepSeek Harness. Review before exporting.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Zhiyuan Vision",
+    "email": "contact@zhiyuanv.com",
+    "url": "https://zhiyuanv.com"
+  },
+  "homepage": "https://github.com/gifts1912/repropack",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gifts1912/repropack.git"
+  },
+  "license": "SEE LICENSE IN LICENSE.md",
+  "keywords": [
+    "数学建模",
+    "数模竞赛",
+    "科研代码打包",
+    "代码依赖",
+    "运行说明",
+    "附件检查",
+    "数据缺失",
+    "数模提交",
+    "reproducibility",
+    "research code",
+    "modeling",
+    "dependency check",
+    "research data",
+    "submission",
+    "handoff",
+    "zip",
+    "research-code",
+    "dependency-check",
+    "research-data",
+    "deepseek-harness",
+    "dsh-plugin",
+    "local-first",
+    "repropack",
+    "dsh",
+    "dsh-bundle"
+  ],
+  "type": "module",
+  "engines": {
+    "dsh": "0.4.0-rc.2"
+  },
+  "exports": {
+    ".": "./host.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-sidebar-documentpreview",
+        "@deepseek-ai/dsh-client-ui-sidebar-right"
+      ]
+    }
+  }
+}
