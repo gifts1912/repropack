@@ -1,7 +1,7 @@
 {
   "name": "dsh-repropack",
   "description": "Research Code Packaging: Inspect dependencies, Review sensitive files, Package a research ZIP. Local processing in DeepSeek Harness. Review before exporting.",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "author": {
     "name": "Zhiyuan Vision",
     "email": "contact@zhiyuanv.com",
@@ -42,7 +42,7 @@
   ],
   "type": "module",
   "engines": {
-    "dsh": "0.4.0-rc.2"
+    "dsh": "0.4.0-rc.1 || 0.4.0-rc.2"
   },
   "exports": {
     ".": "./host.js",
